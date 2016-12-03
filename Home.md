@@ -2,3 +2,6 @@
 * [Requirements](https://drive.google.com/drive/folders/0B1iKcScB1qMMWnZJZkRSWjVGcW8)
 * [Mockups](https://drive.google.com/drive/folders/0B1iKcScB1qMMYk8wbHZ6d2t0RW8)
 * [Technical Design](https://drive.google.com/drive/folders/0Bysv8raAy_4uWUgtdGNYZjcyZGs)
+
+# Servers
+Test server: http://sample-env.snqdnuxbmm.eu-central-1.elasticbeanstalk.com
