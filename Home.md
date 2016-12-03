@@ -4,4 +4,4 @@
 * [Technical Design](https://drive.google.com/drive/folders/0Bysv8raAy_4uWUgtdGNYZjcyZGs)
 
 # Servers
-Test server: http://sample-env.snqdnuxbmm.eu-central-1.elasticbeanstalk.com
+* http://sample-env.snqdnuxbmm.eu-central-1.elasticbeanstalk.com
