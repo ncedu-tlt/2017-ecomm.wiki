@@ -8,4 +8,4 @@
 | ------------- |--------------- | --------- |
 | Dev           | http://sample-env.snqdnuxbmm.eu-central-1.elasticbeanstalk.com | postgresql://ecommercedev1.c91smqgawbej.eu-central-1.rds.amazonaws.com:8080/ecommerceDev1 |
 | CI            | https://ncedu-ecomm.herokuapp.com      |  |
-| CI with Dev DB | https://ncedu-ecomm-dev.herokuapp.com      | postgresql://ecommercedev1.c91smqgawbej.eu-central-1.rds.amazonaws.com:8080/ecommerceDev1 |
+| CI with Dev DB | https://ncedu-ecomm-dev.herokuapp.com (offline)     | postgresql://ecommercedev1.c91smqgawbej.eu-central-1.rds.amazonaws.com:8080/ecommerceDev1 |
