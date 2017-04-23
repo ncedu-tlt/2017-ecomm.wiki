@@ -4,11 +4,11 @@
 2. Устанавливаем webpack и webpack-dev-server (если еще не установлены):
 
    _Windows:_
-   ```
+   ```bat
    npm -g install webpack webpack-dev-server
    ```
    _Linux и macOS:_
-   ```
+   ```bash
    sudo npm -g install webpack webpack-dev-server
    ```
 3. Переходим в папку src/main/webapp проекта.
@@ -19,12 +19,12 @@
 5. Запускаем webpack-dev-server, предварительно установив переменную окружения DEVELOPMENT_MODE:
 
    _Windows:_
-   ```
+   ```bat
    set DEVELOPMENT_MODE=true
    webpack-dev-server
    ```
    _Linux и macOS:_
-   ```
+   ```bash
    DEVELOPMENT_MODE=true webpack-dev-server
    ```
 6. Переходим по адресу http://localhost:8081 и выбираем файл management.html.
